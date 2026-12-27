@@ -1,0 +1,17 @@
+filetype: identify files from their leading bytes and extension
+
+Usage:
+  filetype [--json] [--name NAME] FILE...   identify each FILE (- reads stdin)
+  filetype list [--json]                    list every type filetype knows
+  filetype --help | --version
+
+Options:
+  --json         print JSON instead of text
+  --name NAME    file name to use as the extension hint for stdin
+  -h, --help     print this help
+  -V, --version  print the version
+
+Only the first 65536 bytes of each input are read. Nothing is executed or sent anywhere.
+
+Exit status: 0 when every input was identified, 1 when an input could not be read,
+2 for bad usage.
