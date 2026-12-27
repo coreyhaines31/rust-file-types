@@ -1,0 +1,67 @@
+png         image/png                                                                  png
+jpeg        image/jpeg                                                                 jpg, jpeg, jpe, jfif
+gif         image/gif                                                                  gif
+webp        image/webp                                                                 webp
+bmp         image/bmp                                                                  bmp, dib
+tiff        image/tiff                                                                 tif, tiff
+ico         image/vnd.microsoft.icon                                                   ico
+cur         image/x-win-bitmap                                                         cur
+avif        image/avif                                                                 avif
+heic        image/heic                                                                 heic, heif
+psd         image/vnd.adobe.photoshop                                                  psd
+svg         image/svg+xml                                                              svg
+pdf         application/pdf                                                            pdf
+rtf         application/rtf                                                            rtf
+docx        application/vnd.openxmlformats-officedocument.wordprocessingml.document    docx, docm, dotx
+xlsx        application/vnd.openxmlformats-officedocument.spreadsheetml.sheet          xlsx, xlsm, xltx
+pptx        application/vnd.openxmlformats-officedocument.presentationml.presentation  pptx, pptm, potx
+odt         application/vnd.oasis.opendocument.text                                    odt
+ods         application/vnd.oasis.opendocument.spreadsheet                             ods
+odp         application/vnd.oasis.opendocument.presentation                            odp
+epub        application/epub+zip                                                       epub
+zip         application/zip                                                            zip
+jar         application/java-archive                                                   jar, war, ear
+apk         application/vnd.android.package-archive                                    apk
+gzip        application/gzip                                                           gz, tgz
+bzip2       application/x-bzip2                                                        bz2, tbz2
+xz          application/x-xz                                                           xz, txz
+zstd        application/zstd                                                           zst
+tar         application/x-tar                                                          tar
+7z          application/x-7z-compressed                                                7z
+rar         application/vnd.rar                                                        rar
+mp3         audio/mpeg                                                                 mp3
+aac         audio/aac                                                                  aac
+wav         audio/wav                                                                  wav
+flac        audio/flac                                                                 flac
+ogg         audio/ogg                                                                  ogg, oga
+opus        audio/opus                                                                 opus
+m4a         audio/mp4                                                                  m4a, m4b
+mp4         video/mp4                                                                  mp4, m4v
+mov         video/quicktime                                                            mov, qt
+3gp         video/3gpp                                                                 3gp, 3g2
+webm        video/webm                                                                 webm
+mkv         video/x-matroska                                                           mkv, mka, mk3d
+avi         video/x-msvideo                                                            avi
+ogv         video/ogg                                                                  ogv
+woff        font/woff                                                                  woff
+woff2       font/woff2                                                                 woff2
+ttf         font/ttf                                                                   ttf
+otf         font/otf                                                                   otf
+wasm        application/wasm                                                           wasm
+elf         application/x-elf                                                          elf, so, o
+macho       application/x-mach-binary                                                  dylib
+exe         application/vnd.microsoft.portable-executable                              exe, dll
+class       application/java-vm                                                        class
+sqlite      application/vnd.sqlite3                                                    sqlite, sqlite3, db
+html        text/html                                                                  html, htm
+xml         application/xml                                                            xml
+json        application/json                                                           json
+csv         text/csv                                                                   csv
+markdown    text/markdown                                                              md, markdown
+css         text/css                                                                   css
+javascript  text/javascript                                                            js, mjs, cjs
+yaml        application/yaml                                                           yaml, yml
+toml        application/toml                                                           toml
+text        text/plain                                                                 txt, text, log
+binary      application/octet-stream                                                   bin
+empty       application/x-empty                                                        
