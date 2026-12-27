@@ -1,0 +1,55 @@
+rust-file-types: signature table notice
+
+The file type table in ../src (types.rs and magic.rs) bundles no
+third-party data files. It is original code, MIT licensed with the rest of the
+project (see ../LICENSE), written by hand from facts in public format
+specifications: the bytes each format puts at the start of a file, the offsets
+where they sit, and the format's registered MIME type.
+
+Nothing here is copied from libmagic (file(1)'s magic database) or from
+freedesktop.org shared-mime-info, which carry their own licenses. No standards
+text is reproduced; only the signature bytes, which are facts, are encoded.
+
+Sources consulted, by format:
+
+- MIME type names: the IANA Media Types registry (iana.org/assignments/media-types)
+- PNG: W3C Portable Network Graphics Specification
+- JPEG: JPEG File Interchange Format 1.02 and ITU-T T.81 (SOI marker FF D8)
+- GIF: CompuServe GIF87a and GIF89a specifications
+- WebP, WAVE, AVI: the RIFF container (Microsoft/IBM) and Google's WebP container specification
+- BMP, ICO, CUR: Microsoft BITMAPFILEHEADER/BITMAPINFOHEADER and ICONDIR documentation
+- TIFF: TIFF Revision 6.0 (byte order mark and 42)
+- PSD: Adobe Photoshop File Formats Specification ("8BPS")
+- HEIF/HEIC, AVIF, MP4, M4A, 3GP: ISO base media file format ftyp box and the
+  brand registry at mp4ra.org; AOM AV1 Image File Format
+- QuickTime: Apple QuickTime File Format documentation
+- Matroska and WebM: IETF RFC 8794 (EBML) and the Matroska and WebM DocType definitions
+- PDF: the "%PDF-" file header
+- RTF: Microsoft Rich Text Format specification ("{\rtf")
+- ZIP: PKWARE APPNOTE.TXT (local file header layout)
+- Office Open XML: ECMA-376 part names (word/, xl/, ppt/, [Content_Types].xml)
+- OpenDocument: OASIS OpenDocument packaging (stored "mimetype" first entry)
+- EPUB: W3C EPUB Open Container Format (stored "mimetype" first entry)
+- JAR and APK: JAR file specification (META-INF/MANIFEST.MF); Android APK layout
+  (AndroidManifest.xml, classes.dex)
+- gzip: IETF RFC 1952
+- bzip2: the bzip2 stream header ("BZh" and block size digit)
+- XZ: The .xz File Format (Tukaani)
+- Zstandard: IETF RFC 8878
+- tar: POSIX.1 ustar header ("ustar" at offset 257) and the GNU tar variant
+- 7z: 7-Zip 7z format documentation (signature header)
+- RAR: RAR 4 and RAR 5 archive format technical notes (rarlab)
+- MP3: MPEG-1/2 audio frame header layout; ID3v2.4 tag header (id3.org)
+- AAC: ADTS frame header layout
+- FLAC: IETF RFC 9639
+- Ogg, Opus, Vorbis, Theora: IETF RFC 3533, RFC 7845, and the Vorbis and Theora
+  identification header definitions
+- WOFF, WOFF2: W3C WOFF File Format 1.0 and 2.0
+- TrueType and OpenType: Microsoft OpenType specification (sfnt version)
+- WebAssembly: W3C WebAssembly Core Specification (binary module preamble)
+- ELF: System V Application Binary Interface (e_ident)
+- Mach-O: Apple Mach-O headers (MH_MAGIC, MH_MAGIC_64, FAT_MAGIC)
+- PE: Microsoft PE Format documentation (MZ stub, e_lfanew at 0x3C, "PE\0\0")
+- Java class: The Java Virtual Machine Specification (class file magic and version)
+- SQLite: The SQLite Database File Format (16-byte header string)
+- HTML, XML, SVG: WHATWG MIME Sniffing Standard patterns; W3C XML 1.0 and SVG
