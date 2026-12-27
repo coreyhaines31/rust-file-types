@@ -127,3 +127,8 @@ pub fn identify(head: &[u8], file_name: &str) -> Match {
 pub fn identify_bytes(head: &[u8]) -> Match {
     identify(head, "")
 }
+
+/// Runs the Rust examples in README.md as doctests.
+#[cfg(doctest)]
+#[doc = include_str!("../README.md")]
+struct ReadmeDoctests;
