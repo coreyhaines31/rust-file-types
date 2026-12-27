@@ -1,0 +1,17 @@
+[package]
+name = "filetypes"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Identifies a file from its leading bytes and extension and returns the MIME type"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-file-types"
+readme = "README.md"
+keywords = ["mime", "magic", "file-type", "content-type", "sniffing"]
+categories = ["filesystem", "parser-implementations", "command-line-utilities"]
+
+[lib]
+name = "filetypes"
+path = "src/lib.rs"
+
+[dependencies]
