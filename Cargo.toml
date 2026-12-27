@@ -14,4 +14,8 @@ categories = ["filesystem", "parser-implementations", "command-line-utilities"]
 name = "filetypes"
 path = "src/lib.rs"
 
+[[bin]]
+name = "filetype"
+path = "src/main.rs"
+
 [dependencies]
